@@ -1,1 +1,11 @@
-{"versionCode":7,"versionName":"1.4.0","releaseTitle":"מנהל לידים v1.4.0","releaseNotes":"גרסה 1.4.0 של מנהל לידים.","apkUrl":"https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.4.0/1-lead-manager-v1.4.0.apk","apkFileName":"1-lead-manager-v1.4.0.apk","sha256":"89ee3cfd964efc7dee271dba2789dd1cec242cc86302206ee374d46574b329d4","minAndroidSdk":26,"publishedAt":"2026-12-08T17:15:00Z"}
+{
+  "versionCode": 10,
+  "versionName": "1.5.2",
+  "releaseTitle": "מנהל לידים v1.5.2",
+  "releaseNotes": "תמלול הקלטות שצורפו ידנית, כולל הקלטות ישנות שמקורן לא ברור, נשאר במכשיר גם בניסיון חוזר. כשאין מנוע מקומי זמין, אפשר להוריד מודל מקומי או לעצור בלי להעביר את ההקלטה למנוע רשת.",
+  "apkUrl": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.5.2/LeadManager-v1.5.2.apk",
+  "apkFileName": "LeadManager-v1.5.2.apk",
+  "sha256": "5826cdbe1cc1d03d1b9b9e12e151724106ee3c80fd5a2465d584046002b5bc66",
+  "minAndroidSdk": 26,
+  "publishedAt": "2026-12-21T23:03:47Z"
+}
