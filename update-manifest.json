@@ -1,10 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "1.6.0",
-  "releaseTitle": "מנהל לידים v1.6.0",
-  "releaseNotes": "גרסה 1.6.0",
-  "apkUrl": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.6.0/LeadManager-v1.6.0.2.apk",
-  "apkFileName": "LeadManager-v1.6.0.2.apk",
+  "versionCode": 12,
+  "versionName": "1.6.1",
+  "releaseTitle": "מנהל לידים v1.6.1",
+  "releaseNotes": "בכרטיס הליד מוצגת כעת רק הודעת הוואטסאפ הראשונה, בלי שאר ההודעות.",
+  "apkUrl": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.6.1/lead-manager-v1.6.1.apk",
+  "apkFileName": "lead-manager-v1.6.1.apk",
   "minAndroidSdk": 26,
-  "publishedAt": "2026-12-23T22:20:00Z"
+  "publishedAt": "2026-12-24T13:16:03Z"
 }
