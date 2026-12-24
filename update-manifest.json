@@ -1,12 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "1.6.0",
-  "releaseTitle": "מנהל לידים v1.6.0",
-  "releaseNotes": "כללים אישיים לזיהוי לידים, סימולטור שלא יוצר לידים ורשימת בדיקה לפניות לא ודאיות. שופרה קליטת התראות וואטסאפ משולחים רגילים, והודעות המשך יכולות להתווסף לכרטיס הקיים בלי לאפס את הסטטוס.\r\n\r\nתוצאות הבדיקות האוטומטיות דווחו על ידי צוות הבנייה; קבלת התראה אמיתית מוואטסאפ לא נבדקה בטלפון. זיהוי תלוי בהתראות ש-Android ו-WhatsApp מעבירים לאפליקציה.",
-  "apkUrl": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.6.0/LeadManager-v1.6.0.2.apk",
-  "apkFileName": "LeadManager-v1.6.0.2.apk",
-  "sha256": "306c2ee615b247247cb887241d641652bfbebce16ae09e7bf2fc72c177fc9b3b",
+  "versionCode": 12,
+  "versionName": "1.6.1",
+  "releaseTitle": "מנהל לידים v1.6.1",
+  "releaseNotes": "בכרטיס הליד מוצגת כעת רק הודעת הוואטסאפ הראשונה, בלי שאר ההודעות.",
+  "apkUrl": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.6.1/lead-manager-v1.6.1.apk",
+  "apkFileName": "lead-manager-v1.6.1.apk",
   "minAndroidSdk": 26,
-  "publishedAt": "2026-12-23T22:38:56Z",
-  "size": 14924421
+  "publishedAt": "2026-12-24T12:36:53Z"
 }
