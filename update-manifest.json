@@ -1,10 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "1.6.1",
-  "releaseTitle": "מנהל לידים v1.6.1",
-  "releaseNotes": "בכרטיס הליד מוצגת כעת רק הודעת הוואטסאפ הראשונה, בלי שאר ההודעות.",
-  "apkUrl": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.6.1/lead-manager-v1.6.1.apk",
-  "apkFileName": "lead-manager-v1.6.1.apk",
+  "versionCode": 13,
+  "versionName": "1.6.2",
+  "releaseTitle": "מנהל לידים v1.6.2",
+  "releaseNotes": "שופר זיהוי מספרי טלפון מהתראות WhatsApp ומאנשי קשר. האפליקציה מנסה להשלים מספרים חסרים ועשויה למזג לידים לפי מספר. עודכנו גם כמה מסכים והווידג׳ט.",
+  "apkUrl": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.6.2/lead-manager-v1.6.2.apk",
+  "apkFileName": "lead-manager-v1.6.2.apk",
   "minAndroidSdk": 26,
-  "publishedAt": "2026-12-24T13:16:03Z"
+  "publishedAt": "2026-12-26T23:34:04Z"
 }
