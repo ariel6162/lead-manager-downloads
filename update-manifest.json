@@ -1,10 +1,11 @@
 {
-  "versionCode": 13,
-  "versionName": "1.6.2",
-  "releaseTitle": "מנהל לידים v1.6.2",
-  "releaseNotes": "שופר זיהוי מספרי טלפון מהתראות WhatsApp ומאנשי קשר. האפליקציה מנסה להשלים מספרים חסרים ועשויה למזג לידים לפי מספר. עודכנו גם כמה מסכים והווידג׳ט.",
-  "apkUrl": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.6.2/lead-manager-v1.6.2.apk",
-  "apkFileName": "lead-manager-v1.6.2.apk",
+  "versionCode": 14,
+  "versionName": "1.7.0",
+  "releaseTitle": "מנהל לידים v1.7.0 — מעבר לחנות החדשה",
+  "releaseNotes": "מנהל לידים 1.7.0 — מעבר לחנות החדשה, חתום במפתח חדש.\n\n⚠️ לא מתקין מעל הגרסה הישנה. לפני הסרת הישנה: הגדרות ← \"שתף קובץ גיבוי\". אחרי התקנת 1.7.0: \"ייבא גיבוי מהגרסה הישנה\" במסך הראשי — כל הלידים, ההודעות, השיחות, הסיכומים, חוקי הליד וההגדרות ישוחזרו במיזוג.\n\n• גיבוי מלא (schema v2): לידים, הודעות, שיחות+סיכומים, פגישות, תור בדיקה, תמלולים, הגדרות וחוקים\n• שיתוף קובץ גיבוי + ייבוא ממזג ואידמפוטנטי (ייבוא כפול לא מכפיל)\n• כרטיס מעבר בולט בהגדרות ובמסך הראשי כשהרשימה ריקה\n• סריקה חוזרת של התראות וואטסאפ שעדיין במגש בעת חיבור שירות ההתראות",
+  "apkUrl": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.7.0/lead-manager-v1.7.0.apk",
+  "apkFileName": "lead-manager-v1.7.0.apk",
+  "sha256": "c494436d79873be06b6c9c78aa8d6ea797e017d0a7dd99041da0ab1754d1e12c",
   "minAndroidSdk": 26,
-  "publishedAt": "2026-12-26T23:34:04Z"
+  "publishedAt": "2026-12-27T19:50:00Z"
 }
